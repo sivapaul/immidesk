@@ -1,9 +1,28 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T13:25:44+00:00",
+    "generated_at": "2026-11-29T22:41:20+00:00",
     "sample": false
   },
   "items": [
+    {
+      "id": "dhs_news-bb0bbb9354",
+      "title": "Mexican Alien Granted Green Card by Obama Administration Kills Palm Beach County Sheriff’s Detective in Drunk-Driving Crash on Thanksgiving Day",
+      "summary": "The United States Department of Homeland Security released the following statement after a Mexican alien caused a drunk-driving crash that killed a Palm Beach County Sheriff’s detective on Thanksgiving Day.",
+      "kind": "agency_news",
+      "published": "2026-11-29",
+      "sources": [
+        {
+          "id": "dhs_news",
+          "name": "DHS news",
+          "url": "https://www.dhs.gov/news/2026/11/29/mexican-alien-granted-green-card-obama-administration-kills-palm-beach-county",
+          "published": "2026-11-29"
+        }
+      ],
+      "deadlines": [],
+      "tags": [
+        "gc"
+      ]
+    },
     {
       "id": "uscis_news-df91a4c50c",
       "title": "Oakdale Visa Fraud Scheme Ringleader Sentenced to 10 Years in Federal Prison; Four Co-Conspirators Also Sentenced to Five Years Each",
