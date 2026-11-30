@@ -1,24 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-11-29T22:41:20+00:00",
+    "generated_at": "2026-11-30T08:27:01+00:00",
     "sample": false
   },
   "items": [
-    {
-      "date": "2026-10-30",
-      "type": "effective",
-      "label": "Takes effect",
-      "confidence": "high",
-      "method": "structured",
-      "item_id": "fr-2026-21880",
-      "title": "Suspension of the Commonwealth of the Northern Mariana Islands (CNMI) Economic Vitality & Security Travel Authorization Program (EVS-TAP)",
-      "tags": [
-        "travel"
-      ],
-      "url": "https://www.federalregister.gov/documents/2026/10/27/2026-21880/suspension-of-the-commonwealth-of-the-northern-mariana-islands-cnmi-economic-vitality-and-security",
-      "source": "Federal Register",
-      "kind": "notice"
-    },
     {
       "date": "2026-11-09",
       "type": "comments_close",
