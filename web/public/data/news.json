@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-01T22:41:18+00:00",
+    "generated_at": "2026-12-02T21:39:25+00:00",
     "sample": false
   },
   "items": [
@@ -1645,33 +1645,6 @@
         "h1b",
         "work_visas"
       ]
-    },
-    {
-      "id": "fr-2026-15726",
-      "title": "Visas: Visa Bond Program",
-      "summary": "This rule finalizes the temporary final rule that went into effect on August 20, 2025, which launched a 12-month long Visa Bond Pilot Program (Pilot Program), and establishes a permanent visa bond program. An alien applying for a visa as a temporary visitor for business or pleasure (B-1/B-2) may be required to submit a bond (\"visa bond\") to ensure that the alien maintains his or her nonimmigrant s",
-      "kind": "final_rule",
-      "published": "2026-08-03",
-      "fr_doc": "2026-15726",
-      "sources": [
-        {
-          "id": "federal_register",
-          "name": "Federal Register",
-          "url": "https://www.federalregister.gov/documents/2026/08/03/2026-15726/visas-visa-bond-program",
-          "published": "2026-08-03",
-          "detail": "State Department"
-        }
-      ],
-      "deadlines": [
-        {
-          "date": "2026-08-03",
-          "type": "effective",
-          "label": "Takes effect",
-          "confidence": "high",
-          "method": "structured"
-        }
-      ],
-      "tags": []
     }
   ]
 }

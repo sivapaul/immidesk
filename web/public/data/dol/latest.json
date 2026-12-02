@@ -326,8 +326,8 @@
           "72 (805 Workers)",
           "72",
           "100.0%",
-          "1 (30 Workers)",
-          "71 (686 Workers)"
+          "--",
+          "72 (699 Workers)"
         ],
         [
           "Jul 2026",
@@ -339,7 +339,7 @@
         ],
         [
           "Total Cases Issued Final Decision and Positions Certified (for FY 2026 Second Half Visa Cap)",
-          "10,479 (143,916 Workers)"
+          "10,480 (143,929 Workers)"
         ]
       ]
     },
@@ -398,28 +398,36 @@
           "281 (4,399 Workers)",
           "281",
           "100.0%",
-          "2 (47 Workers)",
-          "279 (3,764 Workers)"
+          "--",
+          "281 (3,805 Workers)"
         ],
         [
           "October 2026",
           "299 (10,082 Workers)",
           "299",
           "100.0%",
-          "41 (994 Workers)",
-          "258 (8,658 Workers)"
+          "33 (905 Workers)",
+          "266 (8,744 Workers)"
         ],
         [
           "November 2026",
-          "1,028 (24,292 Workers)",
-          "820",
-          "80.0%",
-          "699 (17,247 Workers)",
-          "121 (3,092 Workers)"
+          "1,046 (24,817 Workers)",
+          "883",
+          "84.0%",
+          "632 (15,090 Workers)",
+          "251 (6,333 Workers)"
+        ],
+        [
+          "December 2026",
+          "985 (17,188 Workers)",
+          "--",
+          "--",
+          "--",
+          "--"
         ],
         [
           "Total Cases Issued Final Decision and Positions Certified (for FY 2027 First Half Visa Cap)",
-          "3,867 (71,061 Workers)"
+          "3,877 (71,188 Workers)"
         ]
       ]
     },
@@ -571,7 +579,7 @@
   "as_of": "10/31/2026",
   "url": "https://flag.dol.gov/processingtimes",
   "meta": {
-    "generated_at": "2026-12-01T02:08:02+00:00",
+    "generated_at": "2026-12-02T21:39:11+00:00",
     "sample": false,
     "source_url": "https://flag.dol.gov/processingtimes"
   }
