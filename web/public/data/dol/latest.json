@@ -33,17 +33,17 @@
       "rows": [
         [
           "CW-1",
-          "September 2026",
+          "October 2026",
           "--"
         ],
         [
           "H-1B",
-          "July 2026",
+          "August 2026",
           "July 2026"
         ],
         [
           "H-2B",
-          "September 2026",
+          "October 2026",
           "--"
         ],
         [
@@ -53,11 +53,11 @@
         ],
         [
           "Redeterminations",
-          "H-1B: September 2026 PERM: August 2026"
+          "H-1B: September 2026 PERM: September 2026"
         ],
         [
           "Center Director Reviews",
-          "CW-1: September 2026 H-1B: October 2026 H-2B: September 2026 PERM: September 2026"
+          "CW-1: -- H-1B: October 2026 H-2B: September 2026 PERM: September 2026"
         ]
       ]
     },
@@ -72,24 +72,24 @@
           "Remaining Requests ii"
         ],
         [
-          "June 2026",
+          "July 2026",
           "1"
         ],
         [
-          "July 2026",
-          "3"
-        ],
-        [
           "August 2026",
-          "3"
+          "0"
         ],
         [
           "September 2026",
-          "24"
+          "5"
         ],
         [
           "October 2026",
-          "106"
+          "36"
+        ],
+        [
+          "November 2026",
+          "101"
         ]
       ]
     },
@@ -104,24 +104,24 @@
           "Remaining Requests ii"
         ],
         [
-          "June 2026",
+          "July 2026",
           "2"
         ],
         [
-          "July 2026",
-          "20"
-        ],
-        [
           "August 2026",
-          "191"
+          "70"
         ],
         [
           "September 2026",
-          "200"
+          "199"
         ],
         [
           "October 2026",
-          "162"
+          "161"
+        ],
+        [
+          "November 2026",
+          "172"
         ]
       ]
     },
@@ -136,20 +136,16 @@
           "Remaining Requests ii"
         ],
         [
-          "July 2026",
-          "1"
-        ],
-        [
-          "August 2026",
-          "1"
-        ],
-        [
           "September 2026",
-          "218"
+          "21"
         ],
         [
           "October 2026",
-          "3,239"
+          "315"
+        ],
+        [
+          "November 2026",
+          "2.242"
         ]
       ]
     },
@@ -164,28 +160,28 @@
           "Remaining Requests ii"
         ],
         [
-          "May 2026",
-          "12"
-        ],
-        [
           "June 2026",
-          "30"
+          "7"
         ],
         [
           "July 2026",
-          "1,346"
+          "100"
         ],
         [
           "August 2026",
-          "14,925"
+          "5,090"
         ],
         [
           "September 2026",
-          "14,400"
+          "14,365"
         ],
         [
           "October 2026",
-          "13,179"
+          "13,123"
+        ],
+        [
+          "November 2026",
+          "11,199"
         ]
       ]
     },
@@ -576,10 +572,10 @@
       ]
     }
   ],
-  "as_of": "10/31/2026",
+  "as_of": "11/30/2026",
   "url": "https://flag.dol.gov/processingtimes",
   "meta": {
-    "generated_at": "2026-12-02T21:39:11+00:00",
+    "generated_at": "2026-12-04T01:06:56+00:00",
     "sample": false,
     "source_url": "https://flag.dol.gov/processingtimes"
   }
