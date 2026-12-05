@@ -1,9 +1,35 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T23:16:21+00:00",
+    "generated_at": "2026-12-05T07:49:38+00:00",
     "sample": false
   },
   "items": [
+    {
+      "id": "fr-2026-24768",
+      "title": "Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program",
+      "summary": "This rule updates the DHS practice for notifying the public of changes to travel authorization validity periods for travelers with approved travel authorization under the Visa Waiver Program (VWP)'s Electronic System for Travel Authorization (ESTA), which is administered by U.S. Customs and Border Protection (CBP). It provides that notice of any change to ESTA validity periods will be posted on th",
+      "kind": "final_rule",
+      "published": "2026-12-07",
+      "fr_doc": "2026-24768",
+      "sources": [
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program",
+          "published": "2026-12-07",
+          "detail": "Homeland Security Department"
+        }
+      ],
+      "deadlines": [
+        {
+          "date": "2026-12-07",
+          "type": "effective",
+          "label": "Takes effect",
+          "confidence": "high",
+          "method": "structured"
+        }
+      ]
+    },
     {
       "id": "uscis_news-2a36b892dc",
       "title": "Alien from Bosnia Charged with False Claim of U.S. Citizenship and Unlawful Voting in 2024 Election",

@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T23:16:21+00:00",
+    "generated_at": "2026-12-05T07:49:38+00:00",
     "sample": false
   },
   "items": [
@@ -368,6 +368,21 @@
       "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22320/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "source": "Federal Register",
       "kind": "notice"
+    },
+    {
+      "date": "2026-12-07",
+      "type": "effective",
+      "label": "Takes effect",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-24768",
+      "title": "Update to Notification of Travel Authorization Validity Period Changes Under the Visa Waiver Program",
+      "tags": [
+        "travel"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/07/2026-24768/update-to-notification-of-travel-authorization-validity-period-changes-under-the-visa-waiver-program",
+      "source": "Federal Register",
+      "kind": "final_rule"
     },
     {
       "date": "2026-12-07",
