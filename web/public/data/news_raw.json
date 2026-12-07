@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-07T08:16:34+00:00",
+    "generated_at": "2026-12-07T21:58:32+00:00",
     "sample": false
   },
   "items": [
@@ -28,6 +28,29 @@
           "confidence": "high",
           "method": "structured"
         }
+      ]
+    },
+    {
+      "id": "study_in_the_states-bfda9be1ed",
+      "title": "Winter Break Travel: Best Practices for F and M Students",
+      "summary": "",
+      "kind": "agency_news",
+      "published": "2026-12-07",
+      "sources": [
+        {
+          "id": "study_in_the_states",
+          "name": "Study in the States (SEVP)",
+          "url": "https://studyinthestates.dhs.gov/2026/12/winter-break-travel-best-practices-for-f-and-m-students",
+          "published": "2026-12-07"
+        }
+      ],
+      "deadlines": [],
+      "preset_tags": [
+        "students"
+      ],
+      "tags": [
+        "students",
+        "travel"
       ]
     },
     {

@@ -1,7 +1,7 @@
 {
   "release": {
-    "tag": "2026-12-06",
-    "url": "https://github.com/jzebedee/uscis/releases/tag/2026-12-06"
+    "tag": "2026-12-07",
+    "url": "https://github.com/jzebedee/uscis/releases/tag/2026-12-07"
   },
   "forms": [
     {
@@ -2472,10 +2472,10 @@
     }
   ],
   "meta": {
-    "generated_at": "2026-12-06T22:48:05+00:00",
+    "generated_at": "2026-12-07T21:58:16+00:00",
     "sample": false,
     "source_url": "https://egov.uscis.gov/processing-times/",
-    "via": "https://github.com/jzebedee/uscis/releases/tag/2026-12-06"
+    "via": "https://github.com/jzebedee/uscis/releases/tag/2026-12-07"
   },
   "deltas": {
     "I-485": -16.0,
