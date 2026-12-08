@@ -1,7 +1,7 @@
 {
   "tables": [
     {
-      "heading": "https://",
+      "heading": "Scheduled Maintenance",
       "header": [
         "Processing Times Update Schedule"
       ],
@@ -223,19 +223,19 @@
           "MOST RECENT WEEK COMPLETED"
         ],
         [
-          "November 15 - November 21",
-          "909",
-          "909",
+          "November 22 - November 28",
+          "711",
+          "711",
           "100%"
         ],
         [
           "CURRENT PROCESSING STATUS"
         ],
         [
-          "November 22 - November 28",
-          "711",
-          "592",
-          "83.3%"
+          "November 29 - December 5",
+          "1269",
+          "894",
+          "70.4%"
         ]
       ]
     },
@@ -249,13 +249,13 @@
       "rows": [
         [
           "Average Number of Days to Process Complete 2 Cases (cumulative over the last 2 weeks)",
-          "532",
-          "16 Calendar Days"
+          "906",
+          "17 Calendar Days"
         ],
         [
           "Average Number of Days to Process Incomplete Cases (cumulative over the last 2 weeks)",
-          "129",
-          "34 Calendar Days"
+          "120",
+          "35 Calendar Days"
         ]
       ]
     },
@@ -402,33 +402,33 @@
           "299 (10,082 Workers)",
           "299",
           "100.0%",
-          "27 (595 Workers)",
-          "272 (9,054 Workers)"
+          "25 (574 Workers)",
+          "274 (9,075 Workers)"
         ],
         [
           "November 2026",
-          "1,046 (24,817 Workers)",
-          "977",
-          "93.0%",
-          "665 (14,991 Workers)",
-          "312 (8,064 Workers)"
+          "1,044 (24,805 Workers)",
+          "990",
+          "95.0%",
+          "654 (14,515 Workers)",
+          "336 (8,736 Workers)"
         ],
         [
           "December 2026",
-          "1,174 (20,773 Workers)",
-          "2",
+          "1,213 (21,321 Workers)",
+          "3",
           "0.0%",
-          "2 (5 Workers)",
+          "3 (7 Workers)",
           "--"
         ],
         [
           "Total Cases Issued Final Decision and Positions Certified (for FY 2027 First Half Visa Cap)",
-          "3,883 (71,498 Workers)"
+          "3,885 (71,519 Workers)"
         ]
       ]
     },
     {
-      "heading": "CW-1 Processing Times (updated as of close of business 11/28/2026)",
+      "heading": "CW-1 Processing Times (updated as of close of business 12/5/2026)",
       "header": [
         "",
         "STEP 1",
@@ -498,32 +498,40 @@
           "127 (494 Workers)",
           "127",
           "100.0%",
-          "19 (156 Workers)",
-          "108 (280 Workers)"
+          "7 (66 Workers)",
+          "120 (282 Workers)"
         ],
         [
           "September",
           "132 (572 Workers)",
           "132",
           "100.0%",
-          "21 (93 Workers)",
-          "111 (429 Workers)"
+          "18 (86 Workers)",
+          "114 (433 Workers)"
         ],
         [
           "October",
-          "155 (700 Workers)",
-          "155",
+          "154 (699 Workers)",
+          "154",
           "100.0%",
-          "71 (327 Workers)",
-          "84 (301 Workers)"
+          "54 (293 Workers)",
+          "100 (314 Workers)"
         ],
         [
           "November",
           "288 (1,232 Workers)",
-          "264",
-          "93.2%",
-          "106 (392 Workers)",
-          "158 (572 Workers)"
+          "285",
+          "98.6%",
+          "121 (463 Workers)",
+          "164 (589 Workers)"
+        ],
+        [
+          "December",
+          "158 (573 Workers)",
+          "151",
+          "95.6%",
+          "32 (102 Workers)",
+          "119 (339 Workers)"
         ]
       ]
     },
@@ -547,27 +555,27 @@
         ],
         [
           "New CW-1 Visas 8",
-          "957 (4,516 Workers)",
-          "941",
-          "98.3%",
-          "145 (704 Workers)",
-          "796 (2,881 Workers)"
+          "986 (4,622 Workers)",
+          "977",
+          "99.1%",
+          "151 (698 Workers)",
+          "826 (2,901 Workers)"
         ],
         [
           "Renewal of CW-1 Visas 9",
-          "1,267 (4,673 Workers)",
-          "1,259",
-          "99.4%",
-          "89 (359 Workers)",
-          "1,168 (3,613 Workers)"
+          "1,277 (4,713 Workers)",
+          "1,275",
+          "99.8%",
+          "100 (426 Workers)",
+          "1,175 (3,629 Workers)"
         ],
         [
           "TOTALS",
-          "2,224 (9,189 Workers)",
-          "2,200",
-          "98.9%",
-          "236 (1,082 Workers)",
-          "1,964 (6,494 Workers)"
+          "2,263 (9,335 Workers)",
+          "2,252",
+          "99.5%",
+          "251 (1,124 Workers)",
+          "2,001 (6,530 Workers)"
         ]
       ]
     }
@@ -575,7 +583,7 @@
   "as_of": "11/30/2026",
   "url": "https://flag.dol.gov/processingtimes",
   "meta": {
-    "generated_at": "2026-12-07T21:58:18+00:00",
+    "generated_at": "2026-12-08T23:35:13+00:00",
     "sample": false,
     "source_url": "https://flag.dol.gov/processingtimes"
   }
