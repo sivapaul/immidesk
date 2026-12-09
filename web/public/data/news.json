@@ -1,9 +1,74 @@
 {
   "meta": {
-    "generated_at": "2026-12-08T23:35:28+00:00",
+    "generated_at": "2026-12-09T11:26:32+00:00",
     "sample": false
   },
   "items": [
+    {
+      "id": "fr-2026-24995",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Biographic Information (Registration)",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "kind": "notice",
+      "published": "2026-12-09",
+      "fr_doc": "2026-24995",
+      "sources": [
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24995/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+          "published": "2026-12-09",
+          "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
+        },
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24994/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+          "published": "2026-12-09",
+          "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
+        }
+      ],
+      "deadlines": [
+        {
+          "date": "2027-01-08",
+          "type": "comments_close",
+          "label": "Public comments close",
+          "confidence": "high",
+          "method": "structured"
+        }
+      ],
+      "tags": [
+        "citizenship"
+      ]
+    },
+    {
+      "id": "fr-2026-24986",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Petition for CNMI-Only Nonimmigrant Transition Worker and Semiannual Report for CW-1 Employers",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "kind": "notice",
+      "published": "2026-12-09",
+      "fr_doc": "2026-24986",
+      "sources": [
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24986/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+          "published": "2026-12-09",
+          "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
+        }
+      ],
+      "deadlines": [
+        {
+          "date": "2027-01-08",
+          "type": "comments_close",
+          "label": "Public comments close",
+          "confidence": "high",
+          "method": "structured"
+        }
+      ],
+      "tags": [
+        "citizenship"
+      ]
+    },
     {
       "id": "fr-2026-24860",
       "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Record of Abandonment of Lawful Permanent Resident Status",
@@ -156,11 +221,32 @@
           "url": "https://www.federalregister.gov/documents/2026/12/03/2026-24450/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
           "published": "2026-12-03",
           "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
+        },
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24992/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+          "published": "2026-12-09",
+          "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
+        },
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/09/2026-24987/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+          "published": "2026-12-09",
+          "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
         }
       ],
       "deadlines": [
         {
           "date": "2027-02-01",
+          "type": "comments_close",
+          "label": "Public comments close",
+          "confidence": "high",
+          "method": "structured"
+        },
+        {
+          "date": "2027-01-08",
           "type": "comments_close",
           "label": "Public comments close",
           "confidence": "high",
@@ -1782,37 +1868,6 @@
       ],
       "deadlines": [],
       "tags": []
-    },
-    {
-      "id": "fr-2026-16231",
-      "title": "9-11 Response and Biometric Entry-Exit Fee for H-1B and L-1 Visas",
-      "summary": "The Department of Homeland Security (DHS) is amending the regulations concerning the 9-11 Response and Biometric Entry-Exit Fee for certain H-1B and L-1 Visas (9-11 Biometric Fee). The regulatory changes correct DHS's interpretation of statutory language to require that covered employers submit the 9-11 Biometric Fee for all extension of status petitions, regardless of whether the related fraud pr",
-      "kind": "final_rule",
-      "published": "2026-08-10",
-      "fr_doc": "2026-16231",
-      "sources": [
-        {
-          "id": "federal_register",
-          "name": "Federal Register",
-          "url": "https://www.federalregister.gov/documents/2026/08/10/2026-16231/9-11-response-and-biometric-entry-exit-fee-for-h-1b-and-l-1-visas",
-          "published": "2026-08-10",
-          "detail": "Homeland Security Department"
-        }
-      ],
-      "deadlines": [
-        {
-          "date": "2026-09-09",
-          "type": "effective",
-          "label": "Takes effect",
-          "confidence": "high",
-          "method": "structured"
-        }
-      ],
-      "tags": [
-        "fees",
-        "h1b",
-        "work_visas"
-      ]
     }
   ]
 }
