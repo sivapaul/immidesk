@@ -1,25 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T11:26:32+00:00",
+    "generated_at": "2026-12-10T03:04:55+00:00",
     "sample": false
   },
   "items": [
-    {
-      "date": "2026-11-09",
-      "type": "comments_close",
-      "label": "Public comments close",
-      "confidence": "high",
-      "method": "structured",
-      "item_id": "fr-2026-20660",
-      "title": "Optional Practical Training Fees",
-      "tags": [
-        "fees",
-        "students"
-      ],
-      "url": "https://www.federalregister.gov/documents/2026/10/08/2026-20660/optional-practical-training-fees",
-      "source": "Federal Register",
-      "kind": "proposed_rule"
-    },
     {
       "date": "2026-11-10",
       "type": "comments_close",

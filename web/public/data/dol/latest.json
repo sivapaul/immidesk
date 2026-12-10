@@ -1,7 +1,7 @@
 {
   "tables": [
     {
-      "heading": "Scheduled Maintenance",
+      "heading": "https://",
       "header": [
         "Processing Times Update Schedule"
       ],
@@ -583,7 +583,7 @@
   "as_of": "11/30/2026",
   "url": "https://flag.dol.gov/processingtimes",
   "meta": {
-    "generated_at": "2026-12-08T23:35:13+00:00",
+    "generated_at": "2026-12-10T03:04:40+00:00",
     "sample": false,
     "source_url": "https://flag.dol.gov/processingtimes"
   }
