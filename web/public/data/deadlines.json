@@ -1,22 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T19:44:49+00:00",
+    "generated_at": "2026-12-11T10:17:03+00:00",
     "sample": false
   },
   "items": [
-    {
-      "date": "2026-11-10",
-      "type": "comments_close",
-      "label": "Public comments close",
-      "confidence": "high",
-      "method": "structured",
-      "item_id": "fr-2026-18631",
-      "title": "Eliminating the Discretionary 60-Day Grace Period",
-      "tags": [],
-      "url": "https://www.federalregister.gov/documents/2026/09/11/2026-18631/eliminating-the-discretionary-60-day-grace-period",
-      "source": "Federal Register",
-      "kind": "proposed_rule"
-    },
     {
       "date": "2026-11-13",
       "type": "comments_close",
@@ -385,6 +372,21 @@
       "kind": "notice"
     },
     {
+      "date": "2026-12-10",
+      "type": "effective",
+      "label": "Takes effect",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-25257",
+      "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+      "tags": [
+        "work_visas"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
+      "source": "Federal Register",
+      "kind": "final_rule"
+    },
+    {
       "date": "2026-12-15",
       "type": "visa_bulletin",
       "label": "Next Visa Bulletin usually published around mid-month (for January)",
@@ -521,6 +523,21 @@
         "gc"
       ],
       "url": "https://www.federalregister.gov/documents/2026/12/08/2026-24860/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "kind": "notice"
+    },
+    {
+      "date": "2027-02-09",
+      "type": "comments_close",
+      "label": "Public comments close",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-25256",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Genealogy Index Search Request and Genealogy Records Request. Forms G-1041 and G-1041A",
+      "tags": [
+        "citizenship"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25256/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "source": "Federal Register",
       "kind": "notice"
     },

@@ -1,13 +1,92 @@
 {
   "meta": {
-    "generated_at": "2026-12-10T19:44:49+00:00",
+    "generated_at": "2026-12-11T10:17:03+00:00",
     "sample": false
   },
   "items": [
     {
+      "id": "fr-2026-25257",
+      "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
+      "summary": "The Secretary of Homeland Security, after consultation with the Secretary of Labor, is exercising time-limited Fiscal Year 2027 authority to issue up to, but not more than, 64,716 additional visas for the fiscal year. All of these supplemental visas will be available only to American businesses that are suffering or will suffer impending irreparable harm (i.e., permanent and severe financial loss)",
+      "kind": "final_rule",
+      "published": "2026-12-11",
+      "fr_doc": "2026-25257",
+      "sources": [
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
+          "published": "2026-12-11",
+          "detail": "Homeland Security Department, Labor Department, Employment and Training Administration"
+        }
+      ],
+      "deadlines": [
+        {
+          "date": "2026-12-10",
+          "type": "effective",
+          "label": "Takes effect",
+          "confidence": "high",
+          "method": "structured"
+        }
+      ],
+      "tags": [
+        "work_visas"
+      ]
+    },
+    {
+      "id": "fr-2026-25256",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Genealogy Index Search Request and Genealogy Records Request. Forms G-1041 and G-1041A",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed extension of a currently approved collection of information. In accordance with the Paperwork Reduction Act (PRA) of 1995, the information collection notice is published in the Federal Register to obtain comments regarding ",
+      "kind": "notice",
+      "published": "2026-12-11",
+      "fr_doc": "2026-25256",
+      "sources": [
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25256/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+          "published": "2026-12-11",
+          "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
+        }
+      ],
+      "deadlines": [
+        {
+          "date": "2027-02-09",
+          "type": "comments_close",
+          "label": "Public comments close",
+          "confidence": "high",
+          "method": "structured"
+        }
+      ],
+      "tags": [
+        "citizenship"
+      ]
+    },
+    {
+      "id": "fr-2026-25224",
+      "title": "Termination of Family Reunification Parole Processes for Colombians, Cubans, Ecuadorians, Guatemalans, Haitians, Hondurans, and Salvadorans",
+      "summary": "The Department of Homeland Security (\"DHS\") is terminating the Family Reunification Parole (\"FRP\") programs implemented in 2007, 2014, and 2023 (\"programs\") for aliens from Colombia, Cuba, Ecuador, El Salvador, Guatemala, Haiti, and Honduras, and their immediate family members. This Federal Register notice replaces and supersedes the Federal Register notice by the same title published on December ",
+      "kind": "notice",
+      "published": "2026-12-11",
+      "fr_doc": "2026-25224",
+      "sources": [
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25224/termination-of-family-reunification-parole-processes-for-colombians-cubans-ecuadorians-guatemalans",
+          "published": "2026-12-11",
+          "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
+        }
+      ],
+      "deadlines": [],
+      "tags": [
+        "humanitarian"
+      ]
+    },
+    {
       "id": "uscis_news-7edaaf5beb",
       "title": "DHS Terminates Temporary Protected Status for Lebanon",
-      "summary": "The United States Department of Homeland Security (DHS) released the following statement announcing the termination of Lebanon’s Temporary Protected Status (TPS) designation.",
+      "summary": "The United States Department of Homeland Security released a statement announcing the termination of Lebanon’s Temporary Protected Status (TPS) designation.",
       "kind": "agency_news",
       "published": "2026-12-10",
       "sources": [
@@ -28,6 +107,23 @@
       "tags": [
         "humanitarian"
       ]
+    },
+    {
+      "id": "uscis_news-5de7899560",
+      "title": "DHS Terminates Chain Migration Loopholes Prone to Fraud and Abuse, Threats to National Security",
+      "summary": "",
+      "kind": "agency_news",
+      "published": "2026-12-10",
+      "sources": [
+        {
+          "id": "uscis_news",
+          "name": "USCIS newsroom",
+          "url": "https://www.uscis.gov/newsroom/news-releases/dhs-terminates-chain-migration-loopholes-prone-to-fraud-and-abuse-threats-to-national-security",
+          "published": "2026-12-10"
+        }
+      ],
+      "deadlines": [],
+      "tags": []
     },
     {
       "id": "fr-2026-24995",
