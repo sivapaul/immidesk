@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-11T10:17:03+00:00",
+    "generated_at": "2026-12-12T05:53:27+00:00",
     "sample": false
   },
   "items": [
@@ -82,6 +82,23 @@
       "tags": [
         "humanitarian"
       ]
+    },
+    {
+      "id": "uscis_news-0e7d09cdf3",
+      "title": "Federal Grand Jury Returns Indictment Against Two Louisville Men in Visa Fraud Conspiracy",
+      "summary": "",
+      "kind": "agency_news",
+      "published": "2026-12-11",
+      "sources": [
+        {
+          "id": "uscis_news",
+          "name": "USCIS newsroom",
+          "url": "https://www.uscis.gov/newsroom/news-releases/federal-grand-jury-returns-indictment-against-two-louisville-men-in-visa-fraud-conspiracy",
+          "published": "2026-12-11"
+        }
+      ],
+      "deadlines": [],
+      "tags": []
     },
     {
       "id": "uscis_news-7edaaf5beb",
