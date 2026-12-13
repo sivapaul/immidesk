@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T05:53:27+00:00",
+    "generated_at": "2026-12-13T00:10:01+00:00",
     "sample": false
   },
   "items": [
@@ -538,6 +538,21 @@
         "citizenship"
       ],
       "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25256/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "kind": "notice"
+    },
+    {
+      "date": "2027-02-12",
+      "type": "effective",
+      "label": "Takes effect",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-25329",
+      "title": "Termination of the Designation of Lebanon for Temporary Protected Status",
+      "tags": [
+        "humanitarian"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status",
       "source": "Federal Register",
       "kind": "notice"
     },

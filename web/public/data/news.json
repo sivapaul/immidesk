@@ -1,9 +1,38 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T05:53:27+00:00",
+    "generated_at": "2026-12-13T00:10:01+00:00",
     "sample": false
   },
   "items": [
+    {
+      "id": "fr-2026-25329",
+      "title": "Termination of the Designation of Lebanon for Temporary Protected Status",
+      "summary": "Through this notice, the Department of Homeland Security (DHS) announces that the Secretary of Homeland Security (Secretary) is terminating the designation of Lebanon for Temporary Protected Status (TPS). The designation of Lebanon is set to expire on November 27, 2026. After reviewing country conditions and consulting with appropriate U.S. Government agencies, the Secretary determined that Lebano",
+      "kind": "notice",
+      "published": "2026-12-14",
+      "fr_doc": "2026-25329",
+      "sources": [
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status",
+          "published": "2026-12-14",
+          "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
+        }
+      ],
+      "deadlines": [
+        {
+          "date": "2027-02-12",
+          "type": "effective",
+          "label": "Takes effect",
+          "confidence": "high",
+          "method": "structured"
+        }
+      ],
+      "tags": [
+        "humanitarian"
+      ]
+    },
     {
       "id": "fr-2026-25257",
       "title": "Exercise of Time-Limited Authority To Increase the Fiscal Year 2027 Numerical Limitation for the H-2B Temporary Nonagricultural Worker Program",
@@ -1924,25 +1953,6 @@
         "fees",
         "h1b"
       ]
-    },
-    {
-      "id": "fr-2026-16605",
-      "title": "Unified Agenda of Federal Regulatory and Deregulatory Actions",
-      "summary": "This regulatory agenda is a summary of projected regulations, existing regulations, and completed actions of the Department of Homeland Security (DHS) and its components. This agenda provides the public with information about DHS's regulatory and deregulatory activity. DHS expects that this information will enable the public to be more aware of, and effectively participate in, the Department's reg",
-      "kind": "notice",
-      "published": "2026-08-14",
-      "fr_doc": "2026-16605",
-      "sources": [
-        {
-          "id": "federal_register",
-          "name": "Federal Register",
-          "url": "https://www.federalregister.gov/documents/2026/08/14/2026-16605/unified-agenda-of-federal-regulatory-and-deregulatory-actions",
-          "published": "2026-08-14",
-          "detail": "Homeland Security Department"
-        }
-      ],
-      "deadlines": [],
-      "tags": []
     }
   ]
 }

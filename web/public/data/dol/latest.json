@@ -1,7 +1,7 @@
 {
   "tables": [
     {
-      "heading": "https://",
+      "heading": "Scheduled Maintenance",
       "header": [
         "Processing Times Update Schedule"
       ],
@@ -282,8 +282,8 @@
           "8,487 (133,006 Workers)",
           "8,487",
           "100.0%",
-          "1 (8 Workers)",
-          "8,486 (121,596 Workers)"
+          "2 (14 Workers)",
+          "8,485 (121,590 Workers)"
         ],
         [
           "Feb 2026",
@@ -335,7 +335,7 @@
         ],
         [
           "Total Cases Issued Final Decision and Positions Certified (for FY 2026 Second Half Visa Cap)",
-          "10,480 (143,929 Workers)"
+          "10,479 (143,923 Workers)"
         ]
       ]
     },
@@ -402,28 +402,28 @@
           "299 (10,082 Workers)",
           "299",
           "100.0%",
-          "22 (540 Workers)",
-          "277 (9,109 Workers)"
+          "14 (498 Workers)",
+          "285 (9,148 Workers)"
         ],
         [
           "November 2026",
           "1,042 (24,803 Workers)",
           "1,042",
           "100.0%",
-          "525 (11,538 Workers)",
-          "517 (13,098 Workers)"
+          "441 (9,425 Workers)",
+          "601 (15,203 Workers)"
         ],
         [
           "December 2026",
-          "1,254 (21,130 Workers)",
-          "695",
-          "55.0%",
-          "695 (12,146 Workers)",
+          "1,287 (22,612 Workers)",
+          "1,052",
+          "82.0%",
+          "1,052 (18,323 Workers)",
           "--"
         ],
         [
           "Total Cases Issued Final Decision and Positions Certified (for FY 2027 First Half Visa Cap)",
-          "3,889 (71,553 Workers)"
+          "3,897 (71,592 Workers)"
         ]
       ]
     },
@@ -583,7 +583,7 @@
   "as_of": "11/30/2026",
   "url": "https://flag.dol.gov/processingtimes",
   "meta": {
-    "generated_at": "2026-12-11T10:16:50+00:00",
+    "generated_at": "2026-12-13T00:09:47+00:00",
     "sample": false,
     "source_url": "https://flag.dol.gov/processingtimes"
   }
