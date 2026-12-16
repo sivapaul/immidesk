@@ -186,7 +186,23 @@
       ]
     },
     {
-      "heading": "PERM Processing Times (as of 10/31/2026)",
+      "heading": "PERM Processing Times",
+      "header": [
+        "PERM"
+      ],
+      "rows": [
+        [
+          "Processing Queue",
+          "Priority date"
+        ],
+        [
+          "Reconsideration Request to CO",
+          "June 2026"
+        ]
+      ]
+    },
+    {
+      "heading": "PERM Processing Times (as of 11/30/2026)",
       "header": [
         "Determinations",
         "Reporting Period",
@@ -407,28 +423,28 @@
         ],
         [
           "November 2026",
-          "1,042 (24,803 Workers)",
-          "1,042",
+          "1,041 (24,798 Workers)",
+          "1,041",
           "100.0%",
-          "441 (9,425 Workers)",
-          "601 (15,203 Workers)"
+          "412 (8,661 Workers)",
+          "629 (15,962 Workers)"
         ],
         [
           "December 2026",
-          "1,287 (22,612 Workers)",
-          "1,052",
-          "82.0%",
-          "1,052 (18,323 Workers)",
+          "1,310 (22,955 Workers)",
+          "1,139",
+          "87.0%",
+          "1,139 (20,116 Workers)",
           "--"
         ],
         [
           "Total Cases Issued Final Decision and Positions Certified (for FY 2027 First Half Visa Cap)",
-          "3,897 (71,592 Workers)"
+          "3,901 (71,705 Workers)"
         ]
       ]
     },
     {
-      "heading": "CW-1 Processing Times (updated as of close of business 12/5/2026)",
+      "heading": "CW-1 Processing Times (updated as of close of business 12/12/2026)",
       "header": [
         "",
         "STEP 1",
@@ -506,31 +522,31 @@
           "132 (572 Workers)",
           "132",
           "100.0%",
-          "18 (86 Workers)",
-          "114 (433 Workers)"
+          "17 (84 Workers)",
+          "115 (454 Workers)"
         ],
         [
           "October",
           "154 (699 Workers)",
           "154",
           "100.0%",
-          "54 (293 Workers)",
-          "100 (314 Workers)"
+          "44 (256 Workers)",
+          "110 (343 Workers)"
         ],
         [
           "November",
-          "288 (1,232 Workers)",
-          "285",
-          "98.6%",
-          "121 (463 Workers)",
-          "164 (589 Workers)"
+          "289 (1,244 Workers)",
+          "286",
+          "99.0%",
+          "115 (445 Workers)",
+          "171 (604 Workers)"
         ],
         [
           "December",
-          "158 (573 Workers)",
-          "151",
-          "95.6%",
-          "32 (102 Workers)",
+          "191 (709 Workers)",
+          "174",
+          "91.1%",
+          "55 (213 Workers)",
           "119 (339 Workers)"
         ]
       ]
@@ -555,27 +571,27 @@
         ],
         [
           "New CW-1 Visas 8",
-          "986 (4,622 Workers)",
-          "977",
-          "99.1%",
-          "151 (698 Workers)",
-          "826 (2,901 Workers)"
+          "1,006 (4,715 Workers)",
+          "993",
+          "98.7%",
+          "154 (736 Workers)",
+          "839 (2,960 Workers)"
         ],
         [
           "Renewal of CW-1 Visas 9",
-          "1,277 (4,713 Workers)",
-          "1,275",
-          "99.8%",
-          "100 (426 Workers)",
-          "1,175 (3,629 Workers)"
+          "1,290 (4,756 Workers)",
+          "1,283",
+          "99.5%",
+          "103 (442 Workers)",
+          "1,180 (3,635 Workers)"
         ],
         [
           "TOTALS",
-          "2,263 (9,335 Workers)",
-          "2,252",
-          "99.5%",
-          "251 (1,124 Workers)",
-          "2,001 (6,530 Workers)"
+          "2,296 (9,471 Workers)",
+          "2,276",
+          "99.1%",
+          "257 (1,178 Workers)",
+          "2,019 (6,595 Workers)"
         ]
       ]
     }
@@ -583,7 +599,7 @@
   "as_of": "11/30/2026",
   "url": "https://flag.dol.gov/processingtimes",
   "meta": {
-    "generated_at": "2026-12-14T06:27:44+00:00",
+    "generated_at": "2026-12-16T03:45:12+00:00",
     "sample": false,
     "source_url": "https://flag.dol.gov/processingtimes"
   }

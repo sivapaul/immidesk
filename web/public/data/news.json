@@ -1,9 +1,86 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T05:11:41+00:00",
+    "generated_at": "2026-12-16T03:45:27+00:00",
     "sample": false
   },
   "items": [
+    {
+      "id": "fr-2026-25482",
+      "title": "Amending the Premium Processing Timeframe",
+      "summary": "The Department of Homeland Security proposes to amend its premium processing regulations to increase the integrity of USCIS' premium processing program. This rule proposes to require certain conditions be met before starting the premium processing timeframe; expand the scenarios under which the timeframe will stop and recommence; modify when the timeframe is satisfied or stopped; expand the circum",
+      "kind": "proposed_rule",
+      "published": "2026-12-15",
+      "fr_doc": "2026-25482",
+      "sources": [
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe",
+          "published": "2026-12-15",
+          "detail": "Homeland Security Department"
+        }
+      ],
+      "deadlines": [
+        {
+          "date": "2027-02-16",
+          "type": "comments_close",
+          "label": "Public comments close",
+          "confidence": "high",
+          "method": "structured"
+        }
+      ],
+      "tags": [
+        "fees"
+      ]
+    },
+    {
+      "id": "fr-2026-25588",
+      "title": "Protecting Americans From Foreign Extremism",
+      "summary": "",
+      "kind": "presidential",
+      "published": "2026-12-15",
+      "fr_doc": "2026-25588",
+      "sources": [
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25588/protecting-americans-from-foreign-extremism",
+          "published": "2026-12-15",
+          "detail": "Executive Office of the President"
+        }
+      ],
+      "deadlines": [],
+      "tags": []
+    },
+    {
+      "id": "fr-2026-25507",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Waiver of Rights, Privileges, Exemptions and Immunities",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) invites the general public and other Federal agencies to comment upon this proposed extension of a currently approved collection of information. In accordance with the Paperwork Reduction Act (PRA) of 1995, the information collection notice is published in the Federal Register to obtain comments regarding ",
+      "kind": "notice",
+      "published": "2026-12-15",
+      "fr_doc": "2026-25507",
+      "sources": [
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25507/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+          "published": "2026-12-15",
+          "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
+        }
+      ],
+      "deadlines": [
+        {
+          "date": "2027-02-16",
+          "type": "comments_close",
+          "label": "Public comments close",
+          "confidence": "high",
+          "method": "structured"
+        }
+      ],
+      "tags": [
+        "citizenship"
+      ]
+    },
     {
       "id": "fr-2026-25329",
       "title": "Termination of the Designation of Lebanon for Temporary Protected Status",

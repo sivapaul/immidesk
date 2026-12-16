@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-15T05:11:41+00:00",
+    "generated_at": "2026-12-16T03:45:27+00:00",
     "sample": false
   },
   "items": [
@@ -128,21 +128,6 @@
       "kind": "final_rule"
     },
     {
-      "date": "2026-12-15",
-      "type": "visa_bulletin",
-      "label": "Next Visa Bulletin usually published around mid-month (for January)",
-      "confidence": "typical",
-      "tags": [
-        "gc",
-        "family"
-      ],
-      "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html",
-      "item_id": null,
-      "title": "Next Visa Bulletin usually published around mid-month (for January)",
-      "source": "Typical calendar",
-      "kind": "calendar"
-    },
-    {
       "date": "2026-12-22",
       "type": "comments_close",
       "label": "Public comments close",
@@ -221,6 +206,21 @@
       "kind": "notice"
     },
     {
+      "date": "2027-01-15",
+      "type": "visa_bulletin",
+      "label": "Next Visa Bulletin usually published around mid-month (for February)",
+      "confidence": "typical",
+      "tags": [
+        "gc",
+        "family"
+      ],
+      "url": "https://travel.state.gov/content/travel/en/legal/visa-law0/visa-bulletin.html",
+      "item_id": null,
+      "title": "Next Visa Bulletin usually published around mid-month (for February)",
+      "source": "Typical calendar",
+      "kind": "calendar"
+    },
+    {
       "date": "2027-01-19",
       "type": "comments_close",
       "label": "Public comments close",
@@ -294,6 +294,36 @@
         "humanitarian"
       ],
       "url": "https://www.federalregister.gov/documents/2026/12/14/2026-25329/termination-of-the-designation-of-lebanon-for-temporary-protected-status",
+      "source": "Federal Register",
+      "kind": "notice"
+    },
+    {
+      "date": "2027-02-16",
+      "type": "comments_close",
+      "label": "Public comments close",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-25482",
+      "title": "Amending the Premium Processing Timeframe",
+      "tags": [
+        "fees"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25482/amending-the-premium-processing-timeframe",
+      "source": "Federal Register",
+      "kind": "proposed_rule"
+    },
+    {
+      "date": "2027-02-16",
+      "type": "comments_close",
+      "label": "Public comments close",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-25507",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Waiver of Rights, Privileges, Exemptions and Immunities",
+      "tags": [
+        "citizenship"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/15/2026-25507/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
       "source": "Federal Register",
       "kind": "notice"
     },
