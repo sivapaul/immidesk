@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T15:25:05+00:00",
+    "generated_at": "2026-12-16T23:04:46+00:00",
     "sample": false
   },
   "items": [
@@ -53,6 +53,23 @@
       "tags": [
         "citizenship"
       ]
+    },
+    {
+      "id": "uscis_news-5d5e4d69fd",
+      "title": "Cameroonian Alien Pleads Guilty to Conspiring to Provide Material Support to Armed Separatist Fighters to Murder, Kidnap, and Maim Cameroonian Civilians",
+      "summary": "",
+      "kind": "agency_news",
+      "published": "2026-12-16",
+      "sources": [
+        {
+          "id": "uscis_news",
+          "name": "USCIS newsroom",
+          "url": "https://www.uscis.gov/newsroom/news-releases/cameroonian-alien-pleads-guilty-to-conspiring-to-provide-material-support-to-armed-separatist",
+          "published": "2026-12-16"
+        }
+      ],
+      "deadlines": [],
+      "tags": []
     },
     {
       "id": "fr-2026-25482",
@@ -274,6 +291,18 @@
           "name": "DHS news",
           "url": "https://www.dhs.gov/news/2026/12/10/dhs-terminates-temporary-protected-status-lebanon",
           "published": "2026-12-10"
+        },
+        {
+          "id": "uscis_news",
+          "name": "USCIS newsroom",
+          "url": "https://www.uscis.gov/newsroom/alerts/dhs-terminates-temporary-protected-status-for-sudan",
+          "published": "2026-12-16"
+        },
+        {
+          "id": "dhs_news",
+          "name": "DHS news",
+          "url": "https://www.dhs.gov/news/2026/12/16/dhs-terminates-temporary-protected-status-sudan",
+          "published": "2026-12-16"
         }
       ],
       "deadlines": [],
