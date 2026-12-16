@@ -1,9 +1,59 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T03:45:27+00:00",
+    "generated_at": "2026-12-16T15:25:05+00:00",
     "sample": false
   },
   "items": [
+    {
+      "id": "fr-2026-25582",
+      "title": "Agency Information Collection Activities; Revision of a Currently Approved Collection: Petition for Alien Relative",
+      "summary": "The Department of Homeland Security (DHS), U.S. Citizenship and Immigration Services (USCIS) will be submitting the following information collection request to the Office of Management and Budget (OMB) for review and clearance in accordance with the Paperwork Reduction Act of 1995. The purpose of this notice is to allow an additional 30 days for public comments.",
+      "kind": "notice",
+      "published": "2026-12-16",
+      "fr_doc": "2026-25582",
+      "sources": [
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25582/agency-information-collection-activities-revision-of-a-currently-approved-collection-petition-for",
+          "published": "2026-12-16",
+          "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
+        },
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25542/agency-information-collection-activities-revision-of-a-currently-approved-collection-request-for",
+          "published": "2026-12-16",
+          "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
+        },
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/16/2026-25540/agency-information-collection-activities-revision-of-a-currently-approved-collection-immigration",
+          "published": "2026-12-16",
+          "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
+        }
+      ],
+      "deadlines": [
+        {
+          "date": "2027-01-15",
+          "type": "comments_close",
+          "label": "Public comments close",
+          "confidence": "high",
+          "method": "structured"
+        },
+        {
+          "date": "2027-02-16",
+          "type": "comments_close",
+          "label": "Public comments close",
+          "confidence": "high",
+          "method": "structured"
+        }
+      ],
+      "tags": [
+        "citizenship"
+      ]
+    },
     {
       "id": "fr-2026-25482",
       "title": "Amending the Premium Processing Timeframe",
