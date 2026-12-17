@@ -1,9 +1,35 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T05:54:58+00:00",
+    "generated_at": "2026-12-17T15:06:22+00:00",
     "sample": false
   },
   "items": [
+    {
+      "id": "fr-2026-25758",
+      "title": "Termination of the Designation of Sudan for Temporary Protected Status",
+      "summary": "Through this notice, the Department of Homeland Security (DHS) announces that the Secretary of Homeland Security (Secretary) is terminating the designation of Sudan for Temporary Protected Status. The designation of Sudan was set to expire on October 19, 2026. After reviewing country conditions and consulting with appropriate U.S. Government agencies, the Secretary determined that Sudan no longer ",
+      "kind": "notice",
+      "published": "2026-12-17",
+      "fr_doc": "2026-25758",
+      "sources": [
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/17/2026-25758/termination-of-the-designation-of-sudan-for-temporary-protected-status",
+          "published": "2026-12-17",
+          "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
+        }
+      ],
+      "deadlines": [
+        {
+          "date": "2027-02-16",
+          "type": "effective",
+          "label": "Takes effect",
+          "confidence": "high",
+          "method": "structured"
+        }
+      ]
+    },
     {
       "id": "fr-2026-25582",
       "title": "Agency Information Collection Activities; Revision of a Currently Approved Collection: Petition for Alien Relative",
