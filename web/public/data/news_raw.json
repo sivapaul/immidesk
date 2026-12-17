@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T15:06:22+00:00",
+    "generated_at": "2026-12-17T20:34:56+00:00",
     "sample": false
   },
   "items": [
@@ -28,6 +28,26 @@
           "confidence": "high",
           "method": "structured"
         }
+      ]
+    },
+    {
+      "id": "uscis_news-4775d48d67",
+      "title": "USCIS Updates Naturalization Application to Collect Additional Vetting Information",
+      "summary": "",
+      "kind": "agency_news",
+      "published": "2026-12-17",
+      "sources": [
+        {
+          "id": "uscis_news",
+          "name": "USCIS newsroom",
+          "url": "https://www.uscis.gov/newsroom/alerts/uscis-updates-naturalization-application-to-collect-additional-vetting-information",
+          "published": "2026-12-17"
+        }
+      ],
+      "deadlines": [],
+      "preset_tags": [],
+      "tags": [
+        "citizenship"
       ]
     },
     {
