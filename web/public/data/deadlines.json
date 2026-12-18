@@ -1,24 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-17T20:34:56+00:00",
+    "generated_at": "2026-12-18T05:26:13+00:00",
     "sample": false
   },
   "items": [
-    {
-      "date": "2026-11-17",
-      "type": "comments_close",
-      "label": "Public comments close",
-      "confidence": "high",
-      "method": "structured",
-      "item_id": "fr-2026-19142",
-      "title": "60-Day Notice of Proposed Information Collection: DS-864E, Request for Exemption From Immigrant Visa Applicant's Affidavit of Support",
-      "tags": [
-        "gc"
-      ],
-      "url": "https://www.federalregister.gov/documents/2026/09/18/2026-19142/60-day-notice-of-proposed-information-collection-ds-864e-request-for-exemption-from-immigrant-visa",
-      "source": "Federal Register",
-      "kind": "notice"
-    },
     {
       "date": "2026-11-27",
       "type": "comments_close",
