@@ -1,9 +1,26 @@
 {
   "meta": {
-    "generated_at": "2026-12-18T15:01:58+00:00",
+    "generated_at": "2026-12-18T20:32:51+00:00",
     "sample": false
   },
   "items": [
+    {
+      "id": "uscis_news-208291a84b",
+      "title": "Department of Justice Files Case in U.S. Alien Terrorist Removal Court to Deport Iraqi Alien Who Led Terrorists to Attack U.S. Forces in Iraq",
+      "summary": "",
+      "kind": "agency_news",
+      "published": "2026-12-18",
+      "sources": [
+        {
+          "id": "uscis_news",
+          "name": "USCIS newsroom",
+          "url": "https://www.uscis.gov/newsroom/news-releases/department-of-justice-files-case-in-us-alien-terrorist-removal-court-to-deport-iraqi-alien-who-led",
+          "published": "2026-12-18"
+        }
+      ],
+      "deadlines": [],
+      "tags": []
+    },
     {
       "id": "uscis_news-4775d48d67",
       "title": "USCIS Updates Naturalization Application to Collect Additional Vetting Information",
