@@ -1,7 +1,7 @@
 {
   "tables": [
     {
-      "heading": "https://",
+      "heading": "Login.gov Scheduled Maintenance",
       "header": [
         "Processing Times Update Schedule"
       ],
@@ -193,7 +193,7 @@
       "rows": [
         [
           "Processing Queue",
-          "Priority date"
+          "Reconsideration Request Date"
         ],
         [
           "Reconsideration Request to CO",
@@ -599,7 +599,7 @@
   "as_of": "11/30/2026",
   "url": "https://flag.dol.gov/processingtimes",
   "meta": {
-    "generated_at": "2026-12-17T05:54:45+00:00",
+    "generated_at": "2026-12-18T15:01:46+00:00",
     "sample": false,
     "source_url": "https://flag.dol.gov/processingtimes"
   }
