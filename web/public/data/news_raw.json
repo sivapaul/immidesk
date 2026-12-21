@@ -1,9 +1,27 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T05:43:02+00:00",
+    "generated_at": "2026-12-21T17:56:04+00:00",
     "sample": false
   },
   "items": [
+    {
+      "id": "uscis_news-9a6b316d04",
+      "title": "Cuban Alien Sentenced for International Alien Smuggling and Money Laundering Conspiracy",
+      "summary": "",
+      "kind": "agency_news",
+      "published": "2026-12-21",
+      "sources": [
+        {
+          "id": "uscis_news",
+          "name": "USCIS newsroom",
+          "url": "https://www.uscis.gov/newsroom/news-releases/cuban-alien-sentenced-for-international-alien-smuggling-and-money-laundering-conspiracy",
+          "published": "2026-12-21"
+        }
+      ],
+      "deadlines": [],
+      "preset_tags": [],
+      "tags": []
+    },
     {
       "id": "uscis_news-208291a84b",
       "title": "Department of Justice Files Case in U.S. Alien Terrorist Removal Court to Deport Iraqi Alien Who Led Terrorists to Attack U.S. Forces in Iraq",
