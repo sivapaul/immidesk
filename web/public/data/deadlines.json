@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T02:10:05+00:00",
+    "generated_at": "2026-12-22T11:39:03+00:00",
     "sample": false
   },
   "items": [
@@ -109,6 +109,19 @@
         "work_visas"
       ],
       "url": "https://www.federalregister.gov/documents/2026/12/11/2026-25257/exercise-of-time-limited-authority-to-increase-the-fiscal-year-2027-numerical-limitation-for-the",
+      "source": "Federal Register",
+      "kind": "final_rule"
+    },
+    {
+      "date": "2026-12-22",
+      "type": "effective",
+      "label": "Takes effect",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-26100",
+      "title": "Removal of Regulations Relating to the Irish Peace Process Cultural Exchange and Training Program",
+      "tags": [],
+      "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26100/removal-of-regulations-relating-to-the-irish-peace-process-cultural-exchange-and-training-program",
       "source": "Federal Register",
       "kind": "final_rule"
     },

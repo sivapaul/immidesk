@@ -1,9 +1,36 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T02:10:05+00:00",
+    "generated_at": "2026-12-22T11:39:03+00:00",
     "sample": false
   },
   "items": [
+    {
+      "id": "fr-2026-26100",
+      "title": "Removal of Regulations Relating to the Irish Peace Process Cultural Exchange and Training Program",
+      "summary": "The Department of Homeland Security (DHS) is removing regulations related to the Irish Peace Process and Cultural Training Program, which was established on October 30, 1998 and expired on September 30, 2008.",
+      "kind": "final_rule",
+      "published": "2026-12-22",
+      "fr_doc": "2026-26100",
+      "sources": [
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/22/2026-26100/removal-of-regulations-relating-to-the-irish-peace-process-cultural-exchange-and-training-program",
+          "published": "2026-12-22",
+          "detail": "Homeland Security Department"
+        }
+      ],
+      "deadlines": [
+        {
+          "date": "2026-12-22",
+          "type": "effective",
+          "label": "Takes effect",
+          "confidence": "high",
+          "method": "structured"
+        }
+      ],
+      "tags": []
+    },
     {
       "id": "uscis_news-9a6b316d04",
       "title": "Cuban Alien Sentenced for International Alien Smuggling and Money Laundering Conspiracy",
