@@ -1,7 +1,7 @@
 {
   "tables": [
     {
-      "heading": "Login.gov Scheduled Maintenance",
+      "heading": "https://",
       "header": [
         "Processing Times Update Schedule"
       ],
@@ -239,19 +239,19 @@
           "MOST RECENT WEEK COMPLETED"
         ],
         [
-          "November 22 - November 28",
-          "711",
-          "711",
-          "100%"
+          "December 6 - December 12",
+          "1,201",
+          "1,201",
+          "100.0%"
         ],
         [
           "CURRENT PROCESSING STATUS"
         ],
         [
-          "November 29 - December 5",
-          "1269",
-          "894",
-          "70.4%"
+          "December 13 - December 19",
+          "1,287",
+          "899",
+          "69.9%"
         ]
       ]
     },
@@ -265,13 +265,13 @@
       "rows": [
         [
           "Average Number of Days to Process Complete 2 Cases (cumulative over the last 2 weeks)",
-          "906",
-          "17 Calendar Days"
+          "1,451",
+          "16 Calendar Days"
         ],
         [
           "Average Number of Days to Process Incomplete Cases (cumulative over the last 2 weeks)",
-          "120",
-          "35 Calendar Days"
+          "176",
+          "36 Calendar Days"
         ]
       ]
     },
@@ -330,8 +330,8 @@
           "74 (893 Workers)",
           "74",
           "100.0%",
-          "--",
-          "74 (643 Workers)"
+          "2 (21 Workers)",
+          "72 (622 Workers)"
         ],
         [
           "Jun 2026",
@@ -351,7 +351,7 @@
         ],
         [
           "Total Cases Issued Final Decision and Positions Certified (for FY 2026 Second Half Visa Cap)",
-          "10,479 (143,923 Workers)"
+          "10,477 (143,902 Workers)"
         ]
       ]
     },
@@ -378,16 +378,16 @@
           "1,806 (33,927 Workers)",
           "1,806",
           "100.0%",
-          "--",
-          "1,806 (31,438 Workers)"
+          "1 (19 Workers)",
+          "1,805 (31,419 Workers)"
         ],
         [
           "Jul 3 - 5 Group B",
           "714 (15,715 Workers)",
           "714",
           "100.0%",
-          "--",
-          "714 (14,378 Workers)"
+          "1 (16 Workers)",
+          "713 (14,362 Workers)"
         ],
         [
           "July 2026",
@@ -418,33 +418,33 @@
           "299 (10,082 Workers)",
           "299",
           "100.0%",
-          "14 (498 Workers)",
-          "285 (9,148 Workers)"
+          "6 (101 Workers)",
+          "293 (9,537 Workers)"
         ],
         [
           "November 2026",
-          "1,041 (24,798 Workers)",
-          "1,041",
+          "1,039 (24,754 Workers)",
+          "1,039",
           "100.0%",
-          "412 (8,661 Workers)",
-          "629 (15,962 Workers)"
+          "230 (4,450 Workers)",
+          "629 (19,974 Workers)"
         ],
         [
           "December 2026",
-          "1,310 (22,955 Workers)",
-          "1,139",
-          "87.0%",
-          "1,139 (20,116 Workers)",
-          "--"
+          "1,491 (26,912 Workers)",
+          "1,248",
+          "84.0%",
+          "1,244 (21,999 Workers)",
+          "4 (2 Workers)"
         ],
         [
           "Total Cases Issued Final Decision and Positions Certified (for FY 2027 First Half Visa Cap)",
-          "3,901 (71,705 Workers)"
+          "3,903 (71,946 Workers)"
         ]
       ]
     },
     {
-      "heading": "CW-1 Processing Times (updated as of close of business 12/12/2026)",
+      "heading": "CW-1 Processing Times (updated as of close of business 12/19/2026)",
       "header": [
         "",
         "STEP 1",
@@ -514,39 +514,39 @@
           "127 (494 Workers)",
           "127",
           "100.0%",
-          "7 (66 Workers)",
-          "120 (282 Workers)"
+          "6 (59 Workers)",
+          "121 (289 Workers)"
         ],
         [
           "September",
           "132 (572 Workers)",
           "132",
           "100.0%",
-          "17 (84 Workers)",
-          "115 (454 Workers)"
+          "14 (71 Workers)",
+          "118 (458 Workers)"
         ],
         [
           "October",
           "154 (699 Workers)",
           "154",
           "100.0%",
-          "44 (256 Workers)",
-          "110 (343 Workers)"
+          "23 (169 Workers)",
+          "131 (388 Workers)"
         ],
         [
           "November",
-          "289 (1,244 Workers)",
-          "286",
-          "99.0%",
-          "115 (445 Workers)",
-          "171 (604 Workers)"
+          "286 (1,232 Workers)",
+          "284",
+          "99.3%",
+          "93 (383 Workers)",
+          "191 (650 Workers)"
         ],
         [
           "December",
-          "191 (709 Workers)",
-          "174",
-          "91.1%",
-          "55 (213 Workers)",
+          "227 (857 Workers)",
+          "199",
+          "87.7%",
+          "80 (316 Workers)",
           "119 (339 Workers)"
         ]
       ]
@@ -571,27 +571,27 @@
         ],
         [
           "New CW-1 Visas 8",
-          "1,006 (4,715 Workers)",
-          "993",
-          "98.7%",
-          "154 (736 Workers)",
-          "839 (2,960 Workers)"
+          "1,022 (4,767 Workers)",
+          "1,005",
+          "98.3%",
+          "143 (688 Workers)",
+          "862 (3,010 Workers)"
         ],
         [
           "Renewal of CW-1 Visas 9",
-          "1,290 (4,756 Workers)",
-          "1,283",
-          "99.5%",
-          "103 (442 Workers)",
-          "1,180 (3,635 Workers)"
+          "1,307 (4,840 Workers)",
+          "1,294",
+          "99.0%",
+          "92 (424 Workers)",
+          "1,202 (3,687 Workers)"
         ],
         [
           "TOTALS",
-          "2,296 (9,471 Workers)",
-          "2,276",
-          "99.1%",
-          "257 (1,178 Workers)",
-          "2,019 (6,595 Workers)"
+          "2,329 (9,607 Workers)",
+          "2,299",
+          "98.7%",
+          "235 (1,112 Workers)",
+          "2,064 (6,697 Workers)"
         ]
       ]
     }
@@ -599,7 +599,7 @@
   "as_of": "11/30/2026",
   "url": "https://flag.dol.gov/processingtimes",
   "meta": {
-    "generated_at": "2026-12-20T20:06:24+00:00",
+    "generated_at": "2026-12-22T02:09:54+00:00",
     "sample": false,
     "source_url": "https://flag.dol.gov/processingtimes"
   }
