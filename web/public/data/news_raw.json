@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T19:21:25+00:00",
+    "generated_at": "2026-12-23T00:30:25+00:00",
     "sample": false
   },
   "items": [
@@ -29,6 +29,24 @@
           "method": "structured"
         }
       ]
+    },
+    {
+      "id": "uscis_news-efe4f6a261",
+      "title": "Fake Immigration Attorney Accused of Defrauding Clients Out of Millions Indicted on Federal Fraud Charges",
+      "summary": "",
+      "kind": "agency_news",
+      "published": "2026-12-22",
+      "sources": [
+        {
+          "id": "uscis_news",
+          "name": "USCIS newsroom",
+          "url": "https://www.uscis.gov/newsroom/news-releases/fake-immigration-attorney-accused-of-defrauding-clients-out-of-millions-indicted-on-federal-fraud",
+          "published": "2026-12-22"
+        }
+      ],
+      "deadlines": [],
+      "preset_tags": [],
+      "tags": []
     },
     {
       "id": "uscis_news-9a6b316d04",
