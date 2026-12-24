@@ -2472,7 +2472,7 @@
     }
   ],
   "meta": {
-    "generated_at": "2026-12-23T19:00:27+00:00",
+    "generated_at": "2026-12-24T18:45:32+00:00",
     "sample": false,
     "source_url": "https://egov.uscis.gov/processing-times/",
     "via": "https://github.com/jzebedee/uscis/releases/tag/2026-12-20"
@@ -2491,5 +2491,5 @@
     "I-526E": 0.5,
     "I-821D": 0.0
   },
-  "compared_to": "2026-11-23"
+  "compared_to": "2026-11-24"
 }

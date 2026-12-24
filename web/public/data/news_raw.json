@@ -1,9 +1,35 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T11:30:13+00:00",
+    "generated_at": "2026-12-24T18:45:45+00:00",
     "sample": false
   },
   "items": [
+    {
+      "id": "fr-2026-26241",
+      "title": "Adjustment of the EB-5 Minimum Investment Amounts",
+      "summary": "The Department of Homeland Security (DHS or the Department), U.S. Citizenship and Immigration Services (USCIS) is hereby providing notice that it is adjusting the employment-based fifth preference (EB- 5) visa category's minimum investment amounts as required under the Immigration and Nationality Act (INA).",
+      "kind": "notice",
+      "published": "2026-12-28",
+      "fr_doc": "2026-26241",
+      "sources": [
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/28/2026-26241/adjustment-of-the-eb-5-minimum-investment-amounts",
+          "published": "2026-12-28",
+          "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
+        }
+      ],
+      "deadlines": [
+        {
+          "date": "2027-01-01",
+          "type": "effective",
+          "label": "Takes effect",
+          "confidence": "high",
+          "method": "structured"
+        }
+      ]
+    },
     {
       "id": "dhs_news-465a0179a0",
       "title": "DHS Watchdog Finds Inconsistent Vetting and Limited Follow-Up in Failed Biden-Era Afghan Parole Program, Allowing Criminals and Terrorists to Enter the Country",
