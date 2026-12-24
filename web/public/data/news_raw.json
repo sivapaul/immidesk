@@ -1,9 +1,29 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T00:23:46+00:00",
+    "generated_at": "2026-12-24T11:30:13+00:00",
     "sample": false
   },
   "items": [
+    {
+      "id": "dhs_news-465a0179a0",
+      "title": "DHS Watchdog Finds Inconsistent Vetting and Limited Follow-Up in Failed Biden-Era Afghan Parole Program, Allowing Criminals and Terrorists to Enter the Country",
+      "summary": "A new United States Department of Homeland Security (DHS) Office of Inspector General (OIG) report found that the Biden Administration did not consistently conduct recurrent vetting of Afghan nationals paroled into the United States through Operation Allies Refuge (OAR) and Operation Allies Welcome (OAW), allowing criminals and terrorists to come into the country .",
+      "kind": "agency_news",
+      "published": "2026-12-23",
+      "sources": [
+        {
+          "id": "dhs_news",
+          "name": "DHS news",
+          "url": "https://www.dhs.gov/news/2026/12/23/dhs-watchdog-finds-inconsistent-vetting-and-limited-follow-failed-biden-era-afghan",
+          "published": "2026-12-23"
+        }
+      ],
+      "deadlines": [],
+      "preset_tags": [],
+      "tags": [
+        "humanitarian"
+      ]
+    },
     {
       "id": "fr-2026-26100",
       "title": "Removal of Regulations Relating to the Irish Peace Process Cultural Exchange and Training Program",
