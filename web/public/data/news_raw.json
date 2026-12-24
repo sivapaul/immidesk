@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-23T19:00:40+00:00",
+    "generated_at": "2026-12-24T00:23:46+00:00",
     "sample": false
   },
   "items": [
@@ -2525,32 +2525,6 @@
           "date": "2026-09-04",
           "type": "effective",
           "label": "Takes effect",
-          "confidence": "high",
-          "method": "structured"
-        }
-      ]
-    },
-    {
-      "id": "fr-2026-17324",
-      "title": "Fee for Certain H-1B Petitions",
-      "summary": "The Department of Homeland Security (DHS) proposes to establish a $103,265 fee, payable at the time of filing, for all H-1B cap-subject petitions, including those eligible for the advanced degree exemption, which would be imposed in addition to all other applicable fees or payments. This fee would serve as a dedicated revenue mechanism to help recover a portion of the federal government's costs of",
-      "kind": "proposed_rule",
-      "published": "2026-08-25",
-      "fr_doc": "2026-17324",
-      "sources": [
-        {
-          "id": "federal_register",
-          "name": "Federal Register",
-          "url": "https://www.federalregister.gov/documents/2026/08/25/2026-17324/fee-for-certain-h-1b-petitions",
-          "published": "2026-08-25",
-          "detail": "Homeland Security Department"
-        }
-      ],
-      "deadlines": [
-        {
-          "date": "2026-09-24",
-          "type": "comments_close",
-          "label": "Public comments close",
           "confidence": "high",
           "method": "structured"
         }
