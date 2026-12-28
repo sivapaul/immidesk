@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T06:39:37+00:00",
+    "generated_at": "2026-12-28T19:03:22+00:00",
     "sample": false
   },
   "items": [
@@ -33,6 +33,23 @@
         "citizenship",
         "gc"
       ]
+    },
+    {
+      "id": "uscis_news-ff885f9142",
+      "title": "Brazilian Alien Sentenced to Federal Prison for Wire Fraud and Fraudulent Use of Government Seals",
+      "summary": "",
+      "kind": "agency_news",
+      "published": "2026-12-28",
+      "sources": [
+        {
+          "id": "uscis_news",
+          "name": "USCIS newsroom",
+          "url": "https://www.uscis.gov/newsroom/news-releases/brazilian-alien-sentenced-to-federal-prison-for-wire-fraud-and-fraudulent-use-of-government-seals",
+          "published": "2026-12-28"
+        }
+      ],
+      "deadlines": [],
+      "tags": []
     },
     {
       "id": "dhs_news-465a0179a0",
