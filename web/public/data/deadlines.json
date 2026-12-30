@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T06:32:40+00:00",
+    "generated_at": "2026-12-30T16:48:44+00:00",
     "sample": false
   },
   "items": [
@@ -248,6 +248,205 @@
       "url": "https://www.federalregister.gov/documents/2026/11/17/2026-23370/modernizing-the-labor-market-test-and-improving-protections-for-us-workers-in-the-perm-immigrant",
       "source": "Federal Register",
       "kind": "proposed_rule"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "comments_close",
+      "label": "Public comments close",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-26544",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application To Preserve Residence for Naturalization",
+      "tags": [
+        "citizenship"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26544/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "kind": "notice"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "comments_close",
+      "label": "Public comments close",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-26542",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Request for Hearing on a Decision in Naturalization Proceedings Under Section 336",
+      "tags": [
+        "citizenship"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26542/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "kind": "notice"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "comments_close",
+      "label": "Public comments close",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-26541",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Petition for Qualifying Family Member of a U-1 Nonimmigrant",
+      "tags": [
+        "citizenship"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26541/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "kind": "notice"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "comments_close",
+      "label": "Public comments close",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-26540",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Suspension of Deportation or Special Rule Cancellation of Removal (NACARA)",
+      "tags": [
+        "citizenship"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26540/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "kind": "notice"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "comments_close",
+      "label": "Public comments close",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-26538",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Consideration of Deferred Action for Childhood Arrivals",
+      "tags": [
+        "citizenship"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26538/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "kind": "notice"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "comments_close",
+      "label": "Public comments close",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-26535",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Employment Authorization for Abused Nonimmigrant Spouse",
+      "tags": [
+        "citizenship",
+        "family",
+        "gc"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26535/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "kind": "notice"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "comments_close",
+      "label": "Public comments close",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-26534",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application To Adjust Status From Temporary to Permanent Resident",
+      "tags": [
+        "citizenship",
+        "gc"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26534/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "kind": "notice"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "comments_close",
+      "label": "Public comments close",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-26533",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Waiver of Grounds of Inadmissibility Under Sections 245A or 210 of the Immigration and Nationality Act",
+      "tags": [
+        "citizenship"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26533/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "kind": "notice"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "comments_close",
+      "label": "Public comments close",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-26528",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Interagency Record of Request A, G, or NATO Dependent Employment Authorization or Change/Adjustment To/From A, G, or NATO Status",
+      "tags": [
+        "citizenship",
+        "gc"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26528/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "kind": "notice"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "comments_close",
+      "label": "Public comments close",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-26527",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Immigrant Petition by Standalone Investor; Immigrant Petition by Regional Center Investor",
+      "tags": [
+        "citizenship"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26527/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "kind": "notice"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "comments_close",
+      "label": "Public comments close",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-26525",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Notice of Appeal or Motion",
+      "tags": [
+        "citizenship"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26525/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "kind": "notice"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "comments_close",
+      "label": "Public comments close",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-26524",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Permission To Reapply for Admission Into the United States After Deportation or Removal",
+      "tags": [
+        "citizenship"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26524/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "kind": "notice"
+    },
+    {
+      "date": "2027-01-29",
+      "type": "comments_close",
+      "label": "Public comments close",
+      "confidence": "high",
+      "method": "structured",
+      "item_id": "fr-2026-26520",
+      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Nonimmigrant Petition Based on Blanket L Petition",
+      "tags": [
+        "citizenship"
+      ],
+      "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26520/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+      "source": "Federal Register",
+      "kind": "notice"
     },
     {
       "date": "2027-02-01",
