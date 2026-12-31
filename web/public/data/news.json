@@ -1,9 +1,28 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T06:25:11+00:00",
+    "generated_at": "2026-12-31T16:26:34+00:00",
     "sample": false
   },
   "items": [
+    {
+      "id": "dhs_news-455883cf03",
+      "title": "DHS Applauds President Trump’s Signing of the SAFEGUARDS Act, Fueling a New Era of TSA Modernization",
+      "summary": "The United States Department of Homeland Security (DHS) and the Transportation Security Administration (TSA) today welcomed President Donald J. Trump's signing of the Spending Aviation Fees for Equipment, Guaranteeing Upgraded and Advanced Risk Detection and Safety (SAFEGUARDS) Act (S. 2378) into law, bipartisan legislation that redirects passenger aviation security fees back to their original mis",
+      "kind": "agency_news",
+      "published": "2026-12-31",
+      "sources": [
+        {
+          "id": "dhs_news",
+          "name": "DHS news",
+          "url": "https://www.dhs.gov/news/2026/12/31/dhs-applauds-president-trumps-signing-safeguards-act-fueling-new-era-tsa",
+          "published": "2026-12-31"
+        }
+      ],
+      "deadlines": [],
+      "tags": [
+        "fees"
+      ]
+    },
     {
       "id": "fr-2026-26544",
       "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application To Preserve Residence for Naturalization",
@@ -74,11 +93,25 @@
           "url": "https://www.federalregister.gov/documents/2026/12/30/2026-26521/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
           "published": "2026-12-30",
           "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
+        },
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2026/12/31/2026-26610/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
+          "published": "2026-12-31",
+          "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
         }
       ],
       "deadlines": [
         {
           "date": "2027-01-29",
+          "type": "comments_close",
+          "label": "Public comments close",
+          "confidence": "high",
+          "method": "structured"
+        },
+        {
+          "date": "2027-02-01",
           "type": "comments_close",
           "label": "Public comments close",
           "confidence": "high",
