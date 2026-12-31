@@ -1,41 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T22:06:40+00:00",
+    "generated_at": "2026-12-31T06:25:11+00:00",
     "sample": false
   },
   "items": [
-    {
-      "date": "2026-11-30",
-      "type": "comments_close",
-      "label": "Public comments close",
-      "confidence": "high",
-      "method": "structured",
-      "item_id": "fr-2026-22139",
-      "title": "Agency Information Collection Activities; New Collection",
-      "tags": [
-        "citizenship"
-      ],
-      "url": "https://www.federalregister.gov/documents/2026/10/30/2026-22139/agency-information-collection-activities-new-collection",
-      "source": "Federal Register",
-      "kind": "notice"
-    },
-    {
-      "date": "2026-11-30",
-      "type": "effective",
-      "label": "Takes effect",
-      "confidence": "high",
-      "method": "structured",
-      "item_id": "fr-2026-20016",
-      "title": "U.S. Citizenship and Immigration Services Employment-Based Immigrant Visa, Fifth Preference (EB-5) Fee Rule",
-      "tags": [
-        "citizenship",
-        "fees",
-        "gc"
-      ],
-      "url": "https://www.federalregister.gov/documents/2026/09/30/2026-20016/us-citizenship-and-immigration-services-employment-based-immigrant-visa-fifth-preference-eb-5-fee",
-      "source": "Federal Register",
-      "kind": "final_rule"
-    },
     {
       "date": "2026-12-02",
       "type": "comments_close",
