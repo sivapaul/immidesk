@@ -1,9 +1,35 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T01:25:13+00:00",
+    "generated_at": "2027-01-01T12:51:21+00:00",
     "sample": false
   },
   "items": [
+    {
+      "id": "fr-2026-26671",
+      "title": "Extension of Ukraine Designation for Temporary Protected Status",
+      "summary": "The designation of Ukraine for Temporary Protected Status (TPS), which was set to expire on October 19, 2026, is automatically extended to April 19, 2027. Under the TPS statute, if the Secretary of Homeland Security does not determine whether a foreign state continues to meet the conditions for designation for TPS at least 60 days before the expiration of the country's current TPS designation, the",
+      "kind": "notice",
+      "published": "2027-01-04",
+      "fr_doc": "2026-26671",
+      "sources": [
+        {
+          "id": "federal_register",
+          "name": "Federal Register",
+          "url": "https://www.federalregister.gov/documents/2027/01/04/2026-26671/extension-of-ukraine-designation-for-temporary-protected-status",
+          "published": "2027-01-04",
+          "detail": "Homeland Security Department, U.S. Citizenship and Immigration Services"
+        }
+      ],
+      "deadlines": [
+        {
+          "date": "2026-10-20",
+          "type": "effective",
+          "label": "Takes effect",
+          "confidence": "high",
+          "method": "structured"
+        }
+      ]
+    },
     {
       "id": "fr-2026-26610",
       "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Petition for Alien Fiancé(e)",
