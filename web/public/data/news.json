@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-31T16:26:34+00:00",
+    "generated_at": "2027-01-01T01:25:14+00:00",
     "sample": false
   },
   "items": [
@@ -22,6 +22,23 @@
       "tags": [
         "fees"
       ]
+    },
+    {
+      "id": "uscis_news-fd2c7b3854",
+      "title": "CEO of San Jose Technology Company Pleads Guilty to Visa Fraud and PPP Fraud Charges",
+      "summary": "",
+      "kind": "agency_news",
+      "published": "2026-12-31",
+      "sources": [
+        {
+          "id": "uscis_news",
+          "name": "USCIS newsroom",
+          "url": "https://www.uscis.gov/newsroom/news-releases/ceo-of-san-jose-technology-company-pleads-guilty-to-visa-fraud-and-ppp-fraud-charges",
+          "published": "2026-12-31"
+        }
+      ],
+      "deadlines": [],
+      "tags": []
     },
     {
       "id": "fr-2026-26544",
