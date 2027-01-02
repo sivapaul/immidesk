@@ -1,24 +1,9 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T22:16:30+00:00",
+    "generated_at": "2027-01-02T06:21:06+00:00",
     "sample": false
   },
   "items": [
-    {
-      "date": "2026-12-02",
-      "type": "comments_close",
-      "label": "Public comments close",
-      "confidence": "high",
-      "method": "structured",
-      "item_id": "fr-2026-22320",
-      "title": "Agency Information Collection Activities; Extension, Without Change, of a Currently Approved Collection: Application for Free Training for Civics and Citizenship Teachers of Adults; Civics and Citizenship Toolkit",
-      "tags": [
-        "citizenship"
-      ],
-      "url": "https://www.federalregister.gov/documents/2026/11/02/2026-22320/agency-information-collection-activities-extension-without-change-of-a-currently-approved-collection",
-      "source": "Federal Register",
-      "kind": "notice"
-    },
     {
       "date": "2026-12-07",
       "type": "effective",
